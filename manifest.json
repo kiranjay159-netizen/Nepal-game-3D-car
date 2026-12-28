@@ -1,0 +1,19 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "fullscreen",
+  "name": "kiranjay159-netizen.github",
+  "orientation": "any",
+  "scope": "/Crystal land 3D/",
+  "short_name": "kiranjay159-netizen.github",
+  "start_url": "/Crystal land 3D/",
+  "theme_color": "#ffffff",
+  "id": "Crystal land 3D",
+  "description": "I want  make a app .this app is game.app is enjoy and compition",
+  "lang": "en",
+  "categories": [
+    "cars",
+    "entertainment",
+    "games"
+  ]
+}
